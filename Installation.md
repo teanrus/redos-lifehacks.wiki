@@ -352,7 +352,7 @@ sudo tlp-stat -s                # Статус
 ## 🔗 Полезные ссылки
 
 - 🌐 [Репозиторий redos-lifehacks: установка](https://github.com/teanrus/redos-lifehacks/tree/main/docs/installation) — скрипты и руководства
-- 📘 [Официальная документация РЕД ОС](https://wiki.redos.red/)
+- 📘 [Официальная документация РЕД ОС](https://redos.red-soft.ru/base/)
 - 🖨️ [CUPS Official Site](http://www.cups.org/)
 - 📷 [SANE Project](http://www.sane-project.org/)
 - ⏱️ [ВНИИФТРИ NTP](https://www.vniiftri.ru/)
