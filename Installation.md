@@ -1,7 +1,7 @@
 # 📦 Установка и первоначальная настройка
 
 > Энциклопедическая статья: пояснение процессов установки РЕД ОС и первоначальной настройки системы.  
-> Скрипты автоматизации ищите в репозитории: [docs/installation](https://github.com/teanrus/redos-lifehacks/tree/main/docs/installation)
+> Скрипты автоматизации ищите в репозитории: [docs/installation](https://github.com/teanrus/redos-lifehacks/blob/main/docs/installation/readme.md)
 
 ---
 
