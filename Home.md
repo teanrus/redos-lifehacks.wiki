@@ -136,7 +136,3 @@
 - 🌐 [Репозиторий на GitHub](https://github.com/teanrus/redos-lifehacks)
 - 🐛 [Сообщить об ошибке](https://github.com/teanrus/redos-lifehacks/issues)
 - 💬 [Обсуждения](https://github.com/teanrus/redos-lifehacks/discussions)
-
----
-
-*Последнее обновление: Апрель 2026*
