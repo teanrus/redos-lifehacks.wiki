@@ -131,7 +131,8 @@ sshfs user@server:/remote/path /local/mount/point
 | **1С:Предприятие** | [[Установка 1С\|Install-1C]] | Клиент/сервер, PostgreSQL, HASP |
 | **КриптоПро CSP** | [[Установка КриптоПро\|Install-CryptoPro]] | КриптоПро, Рутокен, ГОСТ |
 | **Мессенджеры** | [[Установка мессенджеров\|Install-Messengers]] | Telegram, Среда, MAX, VK |
-| **ViPNet Client** | [[Установка ViPNet\|Install-ViPNet]] | VPN, автозапуск, импорт конфига |
+| **ViPNet Client** | [[Install-ViPNet|Установка ViPNet]] | VPN, автозапуск, импорт конфига |
+| **Workstation CLI** | [[Workstation-Setup-CLI|CLI для workstation setup]] | CLI-интерфейс для установки, удаления и диагностики рабочих мест |
 
 ### Пример: Установка мессенджеров
 

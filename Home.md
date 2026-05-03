@@ -97,6 +97,7 @@
 - [[Установка КриптоПро|Install-CryptoPro]] — **принципы работы**: КриптоПро CSP, Рутокен ЭЦП, ГОСТ-библиотеки, лицензии
 - [[Установка мессенджеров|Install-Messengers]] — **что устанавливает**: Telegram, Среда, MAX, VK, Wine-зависимости
 - [[Установка ViPNet|Install-ViPNet]] — **механизм работы**: ViPNet Client, автозапуск через systemd, импорт конфигураций
+- [[Workstation-Setup-CLI|CLI для workstation setup]] — **полная инструкция**: `check-os`, `list`, `install`, `remove`, `interactive`, `dry-run`, `--variant`, `--workdir`
 
 #### Utils — Обслуживание
 
