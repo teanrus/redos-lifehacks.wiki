@@ -1,6 +1,6 @@
 # 📘 RED OS Lifehacks Wiki
 
-![Logo](assets/Lifehacks-Wiki-logo.png)
+![Logo](./assets/Lifehacks-Wiki-logo.png)
 
 > Энциклопедия к репозиторию [redos-lifehacks](https://github.com/teanrus/redos-lifehacks) — пояснения, концепции и принципы работы скриптов и настроек для **РЕД ОС**
 
