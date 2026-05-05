@@ -1,4 +1,4 @@
-# 📘 Энциклопедия к репозиторию РЕД ОС Lifehacks Wiki
+# 📘 Энциклопедия к репозиторию РЕД ОС Lifehacks
 
 ![Logo](https://github.com/teanrus/redos-lifehacks/blob/main/assets/Lifehacks-Wiki-logo.png?raw=true)
 
