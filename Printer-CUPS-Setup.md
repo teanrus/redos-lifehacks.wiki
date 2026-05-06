@@ -240,7 +240,7 @@ sudo systemctl restart cups
 - 🌐 [Репозиторий redos-lifehacks: printer-setup](https://github.com/teanrus/redos-lifehacks/blob/main/docs/installation/printer-setup.md) — скрипты и руководства
 - 📘 [Официальная документация РЕД ОС](https://redos.red-soft.ru/base/)
 - 🖨️ [CUPS Official Site](http://www.cups.org/)
-- 💻 [Настройка принтера в РЕД ОС через SSH|CUPS-SSH]
+- 💻 [[Настройка принтера в РЕД ОС через SSH|CUPS-SSH]]
 - 📦 [HPLIP Project](https://developers.hp.com/hp-linux-imaging-and-printing)
 
 ---
