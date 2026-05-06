@@ -4,8 +4,6 @@
 [![SSH](https://img.shields.io/badge/SSH-OpenSSH_8.7-333333?style=for-the-badge&logo=openssh)](https://www.openssh.com/)
 [![РЕД ОС](https://img.shields.io/badge/РЕД%20ОС-7.3%20|%208.0-red?style=for-the-badge&logo=linux)](https://redos.red-soft.ru/)
 [![CLI](https://img.shields.io/badge/interface-CLI-black?style=for-the-badge&logo=gnubash)](https://en.wikipedia.org/wiki/Command-line_interface)
-[![lpadmin](https://img.shields.io/badge/lpadmin-принтеры-2E8B57?style=for-the-badge&logo=terminal)](https://www.cups.org/doc/man-lpadmin.html)
-[![ipp](https://img.shields.io/badge/protocol-IPP-FF6600?style=for-the-badge)](https://www.pwg.org/ipp.html)
 
 ## Шаг 1: Подключение по SSH и подготовка системы
 
