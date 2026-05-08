@@ -40,7 +40,7 @@ timedatectl status
 
 Пример вывода:
 
-```
+```txt
                Local time: Ср 2026-04-08 15:30:00 MSK
            Universal time: Ср 2026-04-08 12:30:00 UTC
                  RTC time: Ср 2026-04-08 12:30:00
@@ -99,6 +99,7 @@ sudo timedatectl set-timezone Europe/Moscow
 | `Asia/Kamchatka` | UTC+12 | Петропавловск-Камчатский |
 
 > ⚠️ **После смены пояса** перезапустите сервисы, зависящие от времени:
+>
 > ```bash
 > sudo systemctl restart crond rsyslog
 > ```
@@ -214,7 +215,7 @@ sudo chronyc -a makestep
 
 ### Расшифровка `chronyc sources -v`
 
-```
+```txt
 210 Number of sources = 3
 
   .-- Source mode  '^' = server, '=' = peer, '#' = local clock
@@ -280,6 +281,7 @@ sudo hwclock --show       # Показать текущее время RTC
 **Решение 1** — заставить Windows использовать UTC:
 
 Реестр Windows:
+
 - Путь: `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation`
 - Создать DWORD: `RealTimeIsUniversal = 1`
 
