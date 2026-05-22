@@ -4,7 +4,7 @@
 
 ---
 
-# Содержание
+## Содержание
 
 1. [Общие сведения](#общие-сведения)
 2. [Типы пользователей](#типы-пользователей)
@@ -27,7 +27,7 @@
 
 ---
 
-# Общие сведения
+## Общие сведения
 
 В РЕД ОС управление пользователями основано на стандартных механизмах Linux/POSIX.
 
@@ -48,9 +48,9 @@
 
 ---
 
-# Типы пользователей
+## Типы пользователей
 
-## Root
+### Root
 
 Суперпользователь системы:
 
@@ -63,7 +63,7 @@ UID=0
 
 ---
 
-## Обычные пользователи
+### Обычные пользователи
 
 Создаются для работы пользователей в системе:
 
@@ -81,7 +81,7 @@ teacher01
 
 ---
 
-## Системные пользователи
+### Системные пользователи
 
 Используются службами и сервисами:
 
@@ -99,9 +99,9 @@ postgres
 
 ---
 
-# Основные системные файлы
+## Основные системные файлы
 
-## `/etc/passwd`
+### `/etc/passwd`
 
 Содержит информацию о пользователях.
 
@@ -119,7 +119,7 @@ ivanov:x:1001:1001:Иван Иванов:/home/ivanov:/bin/bash
 
 ---
 
-## `/etc/shadow`
+### `/etc/shadow`
 
 Хранит хеши паролей.
 
@@ -127,31 +127,31 @@ ivanov:x:1001:1001:Иван Иванов:/home/ivanov:/bin/bash
 
 ---
 
-## `/etc/group`
+### `/etc/group`
 
 Информация о группах.
 
 ---
 
-## `/etc/gshadow`
+### `/etc/gshadow`
 
 Пароли групп и административные параметры групп.
 
 ---
 
-# Создание пользователей
+## Создание пользователей
 
-## useradd
+### useradd
 
 Базовое создание пользователя:
 
 ```bash
-sudo useradd ivanov
+sudo useradd eduadmin
 ```
 
 ---
 
-## Создание с домашним каталогом
+### Создание с домашним каталогом
 
 ```bash
 sudo useradd -m ivanov
@@ -159,7 +159,7 @@ sudo useradd -m ivanov
 
 ---
 
-## Создание с указанием shell
+### Создание с указанием shell
 
 ```bash
 sudo useradd -m -s /bin/bash ivanov
@@ -167,7 +167,7 @@ sudo useradd -m -s /bin/bash ivanov
 
 ---
 
-## Создание с комментарием
+### Создание с комментарием
 
 ```bash
 sudo useradd -m -c "Иван Иванов" ivanov
@@ -175,15 +175,15 @@ sudo useradd -m -c "Иван Иванов" ivanov
 
 ---
 
-## Назначение пароля
+### Назначение пароля
 
 ```bash
-sudo passwd ivanov
+sudo passwd eduadmin
 ```
 
 ---
 
-## Создание пользователя одной командой
+### Создание пользователя одной командой
 
 ```bash
 sudo useradd -m -s /bin/bash -c "Teacher User" teacher01
@@ -192,9 +192,9 @@ sudo passwd teacher01
 
 ---
 
-# Удаление пользователей
+## Удаление пользователей
 
-## Удаление учетной записи
+### Удаление учетной записи
 
 ```bash
 sudo userdel ivanov
@@ -202,7 +202,7 @@ sudo userdel ivanov
 
 ---
 
-## Удаление вместе с HOME
+### Удаление вместе с HOME
 
 ```bash
 sudo userdel -r ivanov
@@ -210,11 +210,11 @@ sudo userdel -r ivanov
 
 ---
 
-# Изменение параметров пользователей
+## Изменение параметров пользователей
 
-## usermod
+### usermod
 
-### Изменение shell
+#### Изменение shell
 
 ```bash
 sudo usermod -s /bin/bash ivanov
@@ -222,7 +222,7 @@ sudo usermod -s /bin/bash ivanov
 
 ---
 
-### Изменение домашнего каталога
+#### Изменение домашнего каталога
 
 ```bash
 sudo usermod -d /home/newhome ivanov
@@ -230,17 +230,17 @@ sudo usermod -d /home/newhome ivanov
 
 ---
 
-### Добавление в группу
+#### Добавление в группу
 
 ```bash
-sudo usermod -aG wheel ivanov
+sudo usermod -aG wheel eduadmin
 ```
 
 > Ключ `-aG` добавляет пользователя в дополнительные группы.
 
 ---
 
-### Изменение имени пользователя
+#### Изменение имени пользователя
 
 ```bash
 sudo usermod -l newlogin oldlogin
@@ -248,9 +248,9 @@ sudo usermod -l newlogin oldlogin
 
 ---
 
-# Управление паролями
+## Управление паролями
 
-## Изменение собственного пароля
+### Изменение собственного пароля
 
 ```bash
 passwd
@@ -258,7 +258,7 @@ passwd
 
 ---
 
-## Изменение пароля другого пользователя
+### Изменение пароля другого пользователя
 
 ```bash
 sudo passwd ivanov
@@ -266,7 +266,7 @@ sudo passwd ivanov
 
 ---
 
-## Принудительная смена пароля
+### Принудительная смена пароля
 
 ```bash
 sudo passwd -e ivanov
@@ -274,7 +274,7 @@ sudo passwd -e ivanov
 
 ---
 
-## Блокировка пароля
+### Блокировка пароля
 
 ```bash
 sudo passwd -l ivanov
@@ -282,7 +282,7 @@ sudo passwd -l ivanov
 
 ---
 
-## Разблокировка
+### Разблокировка
 
 ```bash
 sudo passwd -u ivanov
@@ -290,9 +290,9 @@ sudo passwd -u ivanov
 
 ---
 
-# Управление группами
+## Управление группами
 
-## Создание группы
+### Создание группы
 
 ```bash
 sudo groupadd teachers
@@ -300,7 +300,7 @@ sudo groupadd teachers
 
 ---
 
-## Удаление группы
+### Удаление группы
 
 ```bash
 sudo groupdel teachers
@@ -308,7 +308,7 @@ sudo groupdel teachers
 
 ---
 
-## Добавление пользователя в группу
+### Добавление пользователя в группу
 
 ```bash
 sudo usermod -aG teachers ivanov
@@ -316,7 +316,7 @@ sudo usermod -aG teachers ivanov
 
 ---
 
-## Просмотр групп пользователя
+### Просмотр групп пользователя
 
 ```bash
 groups ivanov
@@ -330,7 +330,7 @@ id ivanov
 
 ---
 
-# Права доступа и ownership
+## Права доступа и ownership
 
 Linux использует модель:
 
@@ -340,7 +340,7 @@ owner / group / others
 
 ---
 
-## Просмотр прав
+### Просмотр прав
 
 ```bash
 ls -l
@@ -354,7 +354,7 @@ ls -l
 
 ---
 
-## Изменение владельца
+### Изменение владельца
 
 ```bash
 sudo chown ivanov file.txt
@@ -362,7 +362,7 @@ sudo chown ivanov file.txt
 
 ---
 
-## Изменение группы
+### Изменение группы
 
 ```bash
 sudo chgrp teachers file.txt
@@ -370,7 +370,7 @@ sudo chgrp teachers file.txt
 
 ---
 
-## Изменение прав
+### Изменение прав
 
 ```bash
 chmod 644 file.txt
@@ -378,7 +378,7 @@ chmod 644 file.txt
 
 ---
 
-## Символьная форма chmod
+### Символьная форма chmod
 
 ```bash
 chmod u+x script.sh
@@ -386,7 +386,7 @@ chmod u+x script.sh
 
 ---
 
-# Sudo и административный доступ
+## Sudo и административный доступ
 
 В РЕД ОС административный доступ обычно предоставляется через:
 
@@ -396,7 +396,7 @@ sudo
 
 ---
 
-## Добавление в группу wheel
+### Добавление в группу wheel
 
 ```bash
 sudo usermod -aG wheel ivanov
@@ -404,7 +404,7 @@ sudo usermod -aG wheel ivanov
 
 ---
 
-## Проверка sudo
+### Проверка sudo
 
 ```bash
 sudo whoami
@@ -418,7 +418,7 @@ root
 
 ---
 
-## Конфигурация sudo
+### Конфигурация sudo
 
 Файл:
 
@@ -434,9 +434,9 @@ sudo visudo
 
 ---
 
-# Блокировка и разблокировка пользователей
+## Блокировка и разблокировка пользователей
 
-## Блокировка аккаунта
+### Блокировка аккаунта
 
 ```bash
 sudo usermod -L ivanov
@@ -444,7 +444,7 @@ sudo usermod -L ivanov
 
 ---
 
-## Разблокировка
+### Разблокировка аккаунта
 
 ```bash
 sudo usermod -U ivanov
@@ -460,11 +460,11 @@ sudo passwd -S ivanov
 
 ---
 
-# Настройки профиля пользователя
+## Настройки профиля пользователя
 
-## Файлы профиля
+### Файлы профиля
 
-### Глобальные
+#### Глобальные
 
 ```bash
 /etc/profile
@@ -473,7 +473,7 @@ sudo passwd -S ivanov
 
 ---
 
-### Пользовательские
+#### Пользовательские
 
 ```bash
 ~/.bashrc
@@ -483,7 +483,7 @@ sudo passwd -S ivanov
 
 ---
 
-## Автозапуск приложений
+### Автозапуск приложений
 
 Для KDE:
 
@@ -499,13 +499,13 @@ sudo passwd -S ivanov
 
 ---
 
-# ACL — расширенные права доступа
+## ACL — расширенные права доступа
 
 ACL позволяют выдавать права отдельным пользователям без изменения ownership.
 
 ---
 
-## Установка ACL
+### Установка ACL
 
 ```bash
 sudo setfacl -m u:ivanov:rwx shared/
@@ -513,7 +513,7 @@ sudo setfacl -m u:ivanov:rwx shared/
 
 ---
 
-## Просмотр ACL
+### Просмотр ACL
 
 ```bash
 getfacl shared/
@@ -521,7 +521,7 @@ getfacl shared/
 
 ---
 
-## Удаление ACL
+### Удаление ACL
 
 ```bash
 sudo setfacl -x u:ivanov shared/
@@ -529,9 +529,9 @@ sudo setfacl -x u:ivanov shared/
 
 ---
 
-# Политики безопасности
+## Политики безопасности
 
-## Ограничение входа через shell
+### Ограничение входа через shell
 
 ```bash
 sudo usermod -s /sbin/nologin serviceuser
@@ -539,7 +539,7 @@ sudo usermod -s /sbin/nologin serviceuser
 
 ---
 
-## Срок действия пароля
+### Срок действия пароля
 
 ```bash
 sudo chage -M 90 ivanov
@@ -547,7 +547,7 @@ sudo chage -M 90 ivanov
 
 ---
 
-## Просмотр политики пароля
+### Просмотр политики пароля
 
 ```bash
 sudo chage -l ivanov
@@ -555,7 +555,7 @@ sudo chage -l ivanov
 
 ---
 
-## Ограничение времени действия аккаунта
+### Ограничение времени действия аккаунта
 
 ```bash
 sudo usermod -e 2026-12-31 ivanov
@@ -563,7 +563,7 @@ sudo usermod -e 2026-12-31 ivanov
 
 ---
 
-# LDAP и централизованная аутентификация
+## LDAP и централизованная аутентификация
 
 РЕД ОС поддерживает:
 
@@ -575,7 +575,7 @@ sudo usermod -e 2026-12-31 ivanov
 
 ---
 
-## Основные компоненты
+### Основные компоненты
 
 | Компонент | Назначение                   |
 | --------- | ---------------------------- |
@@ -587,7 +587,7 @@ sudo usermod -e 2026-12-31 ivanov
 
 ---
 
-## Пример подключения к домену
+### Пример подключения к домену
 
 ```bash
 sudo realm join DOMAIN.LOCAL
@@ -595,7 +595,7 @@ sudo realm join DOMAIN.LOCAL
 
 ---
 
-# Журналирование действий пользователей
+## Журналирование действий пользователей
 
 ## История входов
 
@@ -605,7 +605,7 @@ last
 
 ---
 
-## Текущие пользователи
+### Текущие пользователи
 
 ```bash
 who
@@ -613,7 +613,7 @@ who
 
 ---
 
-## История sudo
+### История sudo
 
 ```bash
 sudo journalctl | grep sudo
@@ -621,7 +621,7 @@ sudo journalctl | grep sudo
 
 ---
 
-## Просмотр auth-логов
+### Просмотр auth-логов
 
 ```bash
 sudo journalctl -u sshd
@@ -635,9 +635,9 @@ sudo cat /var/log/secure
 
 ---
 
-# Практические примеры
+## Практические примеры
 
-## Создание преподавателя
+### Создание преподавателя
 
 ```bash
 sudo useradd -m -s /bin/bash teacher01
@@ -647,7 +647,7 @@ sudo usermod -aG wheel teacher01
 
 ---
 
-## Создание пользователя без shell
+### Создание пользователя без shell
 
 ```bash
 sudo useradd -s /sbin/nologin backupsvc
@@ -655,7 +655,7 @@ sudo useradd -s /sbin/nologin backupsvc
 
 ---
 
-## Массовое создание пользователей
+### Массовое создание пользователей
 
 ```bash
 for user in student1 student2 student3
@@ -667,7 +667,7 @@ done
 
 ---
 
-## Резервное копирование HOME пользователя
+### Резервное копирование HOME пользователя
 
 ```bash
 sudo tar -czf ivanov-home.tar.gz /home/ivanov
@@ -675,9 +675,9 @@ sudo tar -czf ivanov-home.tar.gz /home/ivanov
 
 ---
 
-# Рекомендации для организаций
+## Рекомендации для организаций
 
-## Для образовательных учреждений
+### Для образовательных учреждений
 
 Рекомендуется:
 
@@ -690,7 +690,7 @@ sudo tar -czf ivanov-home.tar.gz /home/ivanov
 
 ---
 
-## Для серверов
+### Для серверов
 
 Рекомендуется:
 
@@ -702,7 +702,7 @@ sudo tar -czf ivanov-home.tar.gz /home/ivanov
 
 ---
 
-# Полезные команды
+## Полезные команды
 
 | Команда  | Назначение             |
 | -------- | ---------------------- |
@@ -723,7 +723,7 @@ sudo tar -czf ivanov-home.tar.gz /home/ivanov
 
 ---
 
-# Заключение
+## Заключение
 
 Система управления пользователями в РЕД ОС полностью совместима с классическими механизмами Linux и позволяет:
 
